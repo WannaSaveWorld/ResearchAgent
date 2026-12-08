@@ -1,15 +1,15 @@
 # ResearchAgent 独立项目设计
 
-## 目标与用户授权
+## 项目目标
 
-用户选择以 Future-House/paper-qa 为原型的独立项目，并授权开发、测试后上传到私有仓库 https://github.com/WannaSaveWorld/ResearchAgent 。不复制简历、成绩单、照片及其他个人工作区资料。当前远端只有 README，默认分支 main。
+ResearchAgent 是基于 [PaperQA](https://github.com/Future-House/paper-qa) 的独立项目。
 
-目标是一个可以在本地启动、解释源码、复现评测的科研文献助手。它应支持实验室组会和课题调研中的文献上传、检索、问答及引用核查。实现完成不代表证明了历史部署、历史使用人数或简历时间线。
+项目支持本地运行与评测复现，提供课题调研所需的文献上传、检索、问答及引用核查功能。
 
 ## 方案比较与选择
 
 1. Fork 整个 PaperQA：保留完整上游结构，但代码与依赖范围大，不利于突出新增部分。
-2. 独立项目依赖 PaperQA：明确复用与新增边界，模块较少，方便学习与测试。用户已选择此方案。
+2. 独立项目依赖 PaperQA：明确复用与新增边界，模块较少，方便学习与测试。本项目采用此方案。
 
 Python 3.11+，以可验证的依赖版本为准；复用 PaperQA 的 Doc/Text、证据提取和回答流程，不声称 PaperQA 原生使用 FAISS 或 LangGraph。以适配层隔离上游 API，避免 monkey patch。
 
